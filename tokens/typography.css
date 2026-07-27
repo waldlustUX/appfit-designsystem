@@ -1,0 +1,58 @@
+/* Typography ramp — the file defines no Figma text styles, so these helper
+   classes bind the font-size / weight tokens into the roles the components use.
+   Sizes follow the mobile defaults; wrap a subtree in [data-mode="pc"] etc.
+   to pick up the responsive overrides from fig-tokens.css. */
+
+.ds-display {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-bold);
+  font-size: calc(var(--font-size-display) * 1px);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.ds-headline {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-bold);
+  font-size: calc(var(--font-size-headline) * 1px);
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+.ds-title {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-bold);
+  font-size: calc(var(--font-size-title) * 1px);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+.ds-body {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-regular);
+  font-size: calc(var(--font-size-body-short) * 1px);
+  line-height: 1.5;
+}
+.ds-body-strong {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-medium);
+  font-size: calc(var(--font-size-body-short) * 1px);
+  line-height: 1.5;
+}
+.ds-body-long {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-regular);
+  font-size: calc(var(--font-size-body-long) * 1px);
+  line-height: 1.6;
+}
+.ds-label {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-medium);
+  font-size: calc(var(--font-size-label-l) * 1px);
+  line-height: 1.4;
+}
+.ds-label-s {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-semibold);
+  font-size: calc(var(--font-size-label-s) * 1px);
+  line-height: 1.3;
+}
+
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }

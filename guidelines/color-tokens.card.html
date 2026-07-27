@@ -1,0 +1,19 @@
+<!-- @dsCard group="Colors" viewport="700x180" name="Surface & Text tokens" subtitle="Semantic aliases used by components" -->
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"/><link rel="stylesheet" href="../styles.css"/>
+<style>body{margin:0;padding:20px;font-family:var(--font-sans);background:var(--surface-background-base)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sw{display:flex;flex-direction:column;gap:6px}
+.chip{height:44px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--border-default)}
+.n{font-size:11px;color:var(--text-secondary);font-family:var(--font-mono)}
+.txt{height:44px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;background:var(--surface-background-pure)}</style></head>
+<body><div class="grid">
+<div class="sw"><div class="chip" style="background:var(--surface-background-pure)"></div><span class="n">--surface-…-pure</span></div>
+<div class="sw"><div class="chip" style="background:var(--surface-background-base)"></div><span class="n">--surface-…-base</span></div>
+<div class="sw"><div class="chip" style="background:var(--surface-background-raised)"></div><span class="n">--surface-…-raised</span></div>
+<div class="sw"><div class="chip" style="background:var(--surface-background-accent-1)"></div><span class="n">--surface-…-accent-1</span></div>
+<div class="sw"><div class="txt" style="color:var(--text-primary)">Aa</div><span class="n">--text-primary</span></div>
+<div class="sw"><div class="txt" style="color:var(--text-secondary)">Aa</div><span class="n">--text-secondary</span></div>
+<div class="sw"><div class="txt" style="color:var(--text-accent-1)">Aa</div><span class="n">--text-accent-1</span></div>
+<div class="sw"><div class="txt" style="color:var(--text-disabled)">Aa</div><span class="n">--text-disabled</span></div>
+</div></body></html>

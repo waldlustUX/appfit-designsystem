@@ -1,0 +1,10 @@
+/* ============================================================
+   Design System — global CSS entry point.
+   Consumers link THIS file only. It is a manifest of @import lines;
+   never add rules here directly.
+   ============================================================ */
+
+@import "./tokens/fonts.css";
+@import "./tokens/fig-tokens.css";
+@import "./tokens/typography.css";
+@import "./tokens/fig-typography.css";

@@ -1,0 +1,47 @@
+<!-- @dsCard group="Components" viewport="700x260" name="Actions" subtitle="Button · PaymentButton · FloatingActionButton" -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; padding: 28px; background: var(--surface-background-base); font-family: var(--font-sans); }
+  .row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  .lbl { width: 100%; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-third); margin-bottom: 2px; }
+  .bar { max-width: 340px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const { Button, PaymentButton, FloatingActionButton } = window.MobileWebComponentDesignSystem_3953c8;
+function Demo() {
+  return (
+    <div>
+      <div className="row"><span className="lbl">Button — variants</span>
+        <Button variant="primary" size="lg">주문하기</Button>
+        <Button variant="secondary" size="lg">담기</Button>
+        <Button variant="line" size="lg">더보기</Button>
+        <Button variant="primary" size="lg" disabled>품절</Button>
+      </div>
+      <div className="row"><span className="lbl">Button — sizes & text</span>
+        <Button size="md">Medium</Button>
+        <Button size="sm">Small</Button>
+        <Button variant="text" size="sm">전체보기</Button>
+        <FloatingActionButton icon="Plus24" size="lg" />
+        <FloatingActionButton icon="Search24" size="sm" />
+      </div>
+      <div className="row"><span className="lbl">PaymentButton</span>
+        <div className="bar" style={{width:'100%'}}><PaymentButton price="12,000원" label="결제하기" /></div>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body>
+</html>

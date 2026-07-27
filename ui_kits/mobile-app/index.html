@@ -1,0 +1,34 @@
+<!-- @dsCard group="Mobile App" viewport="390x760" name="Waldlust App" subtitle="Interactive order / wallet click-through" -->
+<!-- @startingPoint section="Mobile App" subtitle="Waldlust cafe app — home, order, wallet" viewport="390x760" -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Waldlust App — UI Kit</title>
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  html, body { margin: 0; height: 100%; background: var(--surface-background-base); font-family: var(--font-sans); }
+  #root { min-height: 100%; }
+  .phone { width: 390px; margin: 0 auto; min-height: 760px; background: var(--surface-background-pure); position: relative; display: flex; flex-direction: column; }
+  .scroll { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .sec { padding: 16px; }
+  .sec-title { font-family: var(--font-sans); font-weight: 700; font-size: 18px; color: var(--text-primary); margin: 0 0 12px; }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 16px 12px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; }
+  .stamps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .stamp { aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .fabwrap { position: absolute; right: 16px; bottom: 88px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel" src="./Home.jsx"></script>
+<script type="text/babel" src="./Wallet.jsx"></script>
+<script type="text/babel" src="./App.jsx"></script>
+</body>
+</html>

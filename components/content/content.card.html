@@ -1,0 +1,55 @@
+<!-- @dsCard group="Components" viewport="700x460" name="Content" subtitle="ProductCard · CouponCard · GiftCard · Barcode · ListRow" -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; padding: 28px; background: var(--surface-background-base); font-family: var(--font-sans); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 640px; }
+  .col { display: flex; flex-direction: column; gap: 16px; }
+  .lbl { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-third); }
+  .card { background: var(--surface-background-pure); border-radius: 12px; box-shadow: inset 0 0 0 1px var(--border-default); overflow: hidden; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const NS = window.MobileWebComponentDesignSystem_3953c8;
+const { ProductCard, CouponCard, GiftCard, Barcode, ListRow, Icon } = NS;
+const img = "../../assets/images/promo-coffee-chill.png";
+function Demo() {
+  return (
+    <div className="grid">
+      <div className="col">
+        <span className="lbl">ProductCard</span>
+        <div style={{display:'flex',gap:16}}>
+          <ProductCard layout="vertical" name="아메리카노" sub="ICE / HOT" price="4,500원" image={img} badge="BEST" />
+        </div>
+        <ProductCard layout="horizontal" name="카페라떼" sub="1개 · 옵션: 아이스" price="5,000원" image={img} />
+        <span className="lbl">ListRow</span>
+        <div className="card">
+          <ListRow leading={<Icon name="Coupon24" size={22} />} title="내 쿠폰" value="3장" />
+          <ListRow leading={<Icon name="Stamp24" size={22} />} title="스탬프" value="7/10" />
+          <ListRow leading={<Icon name="Setting24" size={22} />} title="설정" />
+        </div>
+      </div>
+      <div className="col">
+        <span className="lbl">GiftCard</span>
+        <GiftCard brand="WALDLUST" balance="30,000원" number="•••• •••• •••• 1234" />
+        <span className="lbl">CouponCard</span>
+        <CouponCard title="아메리카노 무료" desc="신규가입 감사 쿠폰" value="무료" expiry="~2026.03.31" image={img} />
+        <span className="lbl">Barcode</span>
+        <Barcode value="8801234 567890" />
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body>
+</html>

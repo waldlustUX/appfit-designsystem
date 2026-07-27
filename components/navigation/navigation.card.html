@@ -1,0 +1,43 @@
+<!-- @dsCard group="Components" viewport="700x360" name="Navigation" subtitle="Header · Tab · Accordion · BottomNavigation" -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; padding: 28px; background: var(--surface-background-base); font-family: var(--font-sans); }
+  .frame { max-width: 375px; background: var(--surface-background-pure); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--border-default); margin-bottom: 20px; }
+  .lbl { font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-third); margin: 0 0 6px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+const NS = window.MobileWebComponentDesignSystem_3953c8;
+const { Header, Tab, Accordion, BottomNavigation, Icon } = NS;
+function Demo() {
+  const [tab, setTab] = React.useState(0);
+  const [nav, setNav] = React.useState(0);
+  return (
+    <div>
+      <div className="frame">
+        <Header title="주문내역" actions={<Icon name="Search24" size={24} />} />
+        <Tab items={["전체","진행중","완료"]} value={tab} onChange={setTab} />
+        <Accordion title="이용 안내" subtitle="필수" defaultOpen>본 상품권은 현금과 교환되지 않으며, 잔액은 계정에서 확인할 수 있습니다.</Accordion>
+        <div style={{borderTop:'1px solid var(--border-default)'}}>
+          <BottomNavigation value={nav} onChange={setNav} />
+        </div>
+      </div>
+      <p className="lbl">Tab — solid</p>
+      <div style={{maxWidth:375}}><Tab variant="solid" items={["매장","포장","배달"]} value={1} onChange={()=>{}} /></div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+</script>
+</body>
+</html>

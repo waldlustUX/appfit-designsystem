@@ -1,0 +1,15 @@
+<!-- @dsCard group="Spacing" viewport="700x160" name="Radius scale" subtitle="4 · 8 · 12 · 16 · 20 · full (px)" -->
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"/><link rel="stylesheet" href="../styles.css"/>
+<style>body{margin:0;padding:24px;background:var(--surface-background-pure);display:flex;gap:16px;flex-wrap:wrap}
+.sw{display:flex;flex-direction:column;gap:6px;align-items:center}
+.box{width:72px;height:72px;background:var(--color-core-secondary-001);box-shadow:inset 0 0 0 1.5px var(--color-core-primary-002)}
+.n{font-family:var(--font-mono);font-size:11px;color:var(--text-third)}</style></head>
+<body>
+<div class="sw"><div class="box" style="border-radius:calc(var(--radius-xs)*1px)"></div><span class="n">xs · 4</span></div>
+<div class="sw"><div class="box" style="border-radius:calc(var(--radius-s)*1px)"></div><span class="n">s · 8</span></div>
+<div class="sw"><div class="box" style="border-radius:calc(var(--radius-m-2)*1px)"></div><span class="n">m · 12</span></div>
+<div class="sw"><div class="box" style="border-radius:calc(var(--radius-l-2)*1px)"></div><span class="n">l · 16</span></div>
+<div class="sw"><div class="box" style="border-radius:calc(var(--radius-xl)*1px)"></div><span class="n">xl · 20</span></div>
+<div class="sw"><div class="box" style="border-radius:calc(var(--radius-full-2)*1px)"></div><span class="n">full</span></div>
+</body></html>
